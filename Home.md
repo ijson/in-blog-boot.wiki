@@ -1,5 +1,5 @@
 Welcome to the in-blog-boot wiki!
 
-# Update Record
+# 升级记录
 
-[Upgrade Record](upgrade/record)
+[代码升级记录](upgrade/record)
